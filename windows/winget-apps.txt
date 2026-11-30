@@ -1,40 +1,56 @@
-# Media
+[Media]
 VideoLAN.VLC
+Jellyfin.JellyfinMediaPlayer category=personal
 
-# Productivity
+[Productivity]
+Foxit.PhantomPDF.Subscription
 Greenshot.Greenshot
 Microsoft.Office
 
-# Communication
-Discord.Discord
+[Communication]
+Discord.Discord category=personal
 SlackTechnologies.Slack
 
-# Tools
+[Gaming]
+EpicGames.EpicGamesLauncher category=personal
+MoonlightGameStreamingProject.Moonlight category=personal
+Valve.Steam category=personal
+
+[Tools]
 7zip.7zip
 AutoHotkey.AutoHotkey
 Bitwarden.Bitwarden
 Bitwarden.CLI
-BornToBeRoot.NETworkManager
 CPUID.CPU-Z
-Docker.DockerDesktop
 gerardog.gsudo
-GermanCoding.SyncTrayzor
-Git.Git
+GermanCoding.SyncTrayzor category=personal
 ImageMagick.ImageMagick
-Insecure.Nmap
 Mobatek.Mobaxterm
 Microsoft.PowerToys
-Microsoft.VisualStudioCode
-Neovim.Neovim
-Ookla.Speedtest.CLI
-Ookla.Speedtest.Desktop
 Splashtop.SplashtopBusiness
 Starship.Starship
 Syncthing.Syncthing
-WireGuard.WireGuard
+
+[Dev]
+Git.Git
+Helm.Helm
+jqlang.jq
+Kubernetes.kubectl
+Microsoft.VisualStudioCode
+Neovim.Neovim
+RedHat.Podman-Desktop
+
+[Networking]
+ar51an.iPerf3
+BornToBeRoot.NETworkManager
+Insecure.Nmap
+Ookla.Speedtest.CLI
+Ookla.Speedtest.Desktop
+PJO2.tftpd64
+WireGuard.WireGuard category=personal
 WireSharkFoundation.WireShark
 
-# Creative
+[Creative]
 Inkscape.Inkscape
-OpenSCAD.OpenSCAD
-SoftFever.OrcaSlicer
+OpenSCAD.OpenSCAD category=personal
+SoftFever.OrcaSlicer category=personal

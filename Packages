@@ -1,0 +1,54 @@
+Package: libvterm-bin
+Source: libvterm
+Priority: optional
+Section: misc
+Installed-Size: 64
+Maintainer: James McCoy <jamessan@debian.org>
+Architecture: amd64
+Version: 0.3.3-1~bpo24.04.1~ppa1
+Depends: libc6 (>= 2.34), libvterm0 (>= 0.3.1)
+Filename: pool/main/libv/libvterm/libvterm-bin_0.3.3-1~bpo24.04.1~ppa1_amd64.deb
+Size: 14436
+MD5sum: 8b9fe4d8d74c728703f5006a173ff98d
+SHA1: 5f36f3b935ca522efcd1797c105d4066bdf1da24
+SHA256: 91c24d488a4e5f9c78ee33e95e4ae3466327963e605194172193ce86683699e5
+Description: abstract terminal library (utility programs)
+Description-md5: 8134bf94a84010197f0d3d8dd7acf5a7
+
+Package: libvterm-dev
+Source: libvterm
+Priority: optional
+Section: libdevel
+Installed-Size: 150
+Maintainer: James McCoy <jamessan@debian.org>
+Architecture: amd64
+Version: 0.3.3-1~bpo24.04.1~ppa1
+Depends: libvterm0 (= 0.3.3-1~bpo24.04.1~ppa1)
+Filename: pool/main/libv/libvterm/libvterm-dev_0.3.3-1~bpo24.04.1~ppa1_amd64.deb
+Size: 45984
+MD5sum: ee7d98bfe4e2c550c91b0cac583cd59e
+SHA1: 46fdb4c4ceef7a2fffa050792d347e81ae55df36
+SHA256: 37ee6ccc91495d5ab32b73c37fbd1317805038a965745c86d93bbd2472bddf2c
+Description: abstract terminal library (development files)
+Description-md5: 7d0b3b3e9cd6e044789186520c19fe10
+Multi-Arch: same
+
+Package: libvterm0
+Source: libvterm
+Priority: optional
+Section: libs
+Installed-Size: 93
+Maintainer: James McCoy <jamessan@debian.org>
+Architecture: amd64
+Version: 0.3.3-1~bpo24.04.1~ppa1
+Depends: libc6 (>= 2.14)
+Breaks: neovim (<< 0.4), pangoterm (<< 0~bzr608)
+Filename: pool/main/libv/libvterm/libvterm0_0.3.3-1~bpo24.04.1~ppa1_amd64.deb
+Size: 36238
+MD5sum: 9f0866fd669e9acc0be79c541ace4473
+SHA1: cdd69f3e29c59b6e763bee8e84f0ecdef8b37652
+SHA256: 182c298b2c35b47a49ac55407e4a108c77a8fba7d21e6df07a53c4fa7a01baff
+Description: abstract terminal library
+Description-md5: a8dcab7805f6d77ff4f35929b30f0ee9
+Multi-Arch: same
+

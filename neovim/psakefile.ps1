@@ -4,7 +4,7 @@ Properties {
 	$ConfigDir = "$env:LOCALAPPDATA/nvim"
 	$ConfigFile = "$ConfigDir/init.lua"
 	$AutoloadDir = "$ConfigDir/autoload"
-	$PlugFile = "$ConfigDir/autoload/plug.vim"
+	$PlugFile = "$AutoloadDir/plug.vim"
 	$PlugUri = "https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim"
 }
 

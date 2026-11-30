@@ -45,3 +45,31 @@ function New-StartupShortcut($TargetPath) {
 	$Shortcut.TargetPath = "$($TargetPath)"
 	$Shortcut.Save()
 }
+
+function Invoke-InventoryParser($InventoryContents) {
+  $Inventory = @{}
+  $CurrentGroupName = ""
+  $CurrentGroup = New-Object System.Collections.ArrayList
+  foreach($Line in $InventoryContents) {
+    if ($Line -eq "") { continue }
+    elseif ($Line -match "^([\w]+)\]") {
+      # Starting a new group
+      if ($CurrentGroup.Count -ne 0) {
+        $Inventory[$CurrentGroupName] = $CurrentGroup
+      }
+      $CurrentGroupName = $matches[1]
+      $CurrentGroup = New-Object System.Collections.ArrayList
+    }
+    else {
+      $Line -match '^([\w\.]+)'
+      $PackageId = $Matches[1]
+      $Category = "all"
+      if ($Line -match '(?<key>[\w]+)=(?<val>[\w]+)') {
+        # Assume the only key is category for now
+        $Category = $Matches.val
+      }
+      $CurrentGroup.Add([pscustomobject]@{id=$PackageId; Category=$Category})
+    }
+  }
+  $Inventory
+}
